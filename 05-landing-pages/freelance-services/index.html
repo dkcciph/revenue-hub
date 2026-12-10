@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Freelance Services — Writing, Automation &amp; Growth</title>
+<meta name="description" content="Hire a skilled freelancer for content writing, workflow automation, and social media management. Quality work, fast delivery, zero risk.">
+<meta name="keywords" content="freelance writer, automation expert, social media manager, hire freelancer">
+<meta property="og:title" content="Professional Freelance Services">
+<meta property="og:description" content="Content writing, automation, and social media growth — delivered fast.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://via.placeholder.com/1200x630/6C63FF/ffffff?text=Freelance+Services">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0b0d17;--surface:#12152a;--border:#1e2240;
+  --text:#e4e6f0;--muted:#8b8fa8;--accent:#6C63FF;--accent2:#FF6584;
+  --radius:12px;--shadow:0 4px 24px rgba(0,0,0,.3);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(11,13,23,.85);backdrop-filter:blur(16px);border-bottom:1px solid var(--border);padding:16px 0}
+nav .container{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:1.25rem;color:#fff}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:28px;list-style:none}
+.nav-links a{color:var(--muted);font-size:.9rem;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-cta{background:var(--accent);color:#fff;padding:8px 20px;border-radius:8px;font-weight:600;font-size:.85rem;transition:transform .2s,box-shadow .2s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(108,99,255,.4)}
+.mobile-toggle{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+
+/* HERO */
+.hero{padding:160px 0 100px;text-align:center;position:relative}
+.hero::before{content:'';position:absolute;top:60px;left:50%;transform:translateX(-50%);width:600px;height:600px;background:radial-gradient(circle,rgba(108,99,255,.15),transparent 70%);pointer-events:none}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:800;line-height:1.15;margin-bottom:20px}
+.hero h1 .gradient{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:560px;margin:0 auto 36px}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 32px;border-radius:10px;font-weight:600;font-size:1rem;transition:all .25s;border:none;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 4px 20px rgba(108,99,255,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 28px rgba(108,99,255,.5)}
+.btn-outline{background:transparent;color:var(--text);border:1.5px solid var(--border)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.stats{display:flex;gap:48px;justify-content:center;margin-top:60px;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-num{font-size:2rem;font-weight:800;color:#fff}
+.stat-label{font-size:.85rem;color:var(--muted);margin-top:4px}
+
+/* SERVICES */
+section{padding:100px 0}
+.section-label{display:inline-block;background:rgba(108,99,255,.12);color:var(--accent);padding:6px 16px;border-radius:20px;font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;margin-bottom:16px}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.4rem);font-weight:800;margin-bottom:16px}
+.section-sub{color:var(--muted);max-width:520px;margin-bottom:48px}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.service-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px 28px;transition:transform .25s,border-color .25s}
+.service-card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.service-icon{width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px}
+.service-card:nth-child(1) .service-icon{background:rgba(108,99,255,.15)}
+.service-card:nth-child(2) .service-icon{background:rgba(255,101,132,.15)}
+.service-card:nth-child(3) .service-icon{background:rgba(0,210,180,.15)}
+.service-card h3{font-size:1.2rem;font-weight:700;margin-bottom:10px}
+.service-card p{color:var(--muted);font-size:.95rem}
+.service-card ul{list-style:none;margin-top:16px}
+.service-card li{padding:6px 0;color:var(--muted);font-size:.9rem;display:flex;align-items:center;gap:8px}
+.service-card li::before{content:'✓';color:var(--accent);font-weight:700}
+
+/* PRICING */
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;align-items:start}
+.price-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px 28px;position:relative;transition:transform .25s}
+.price-card:hover{transform:translateY(-4px)}
+.price-card.featured{border-color:var(--accent);box-shadow:0 0 40px rgba(108,99,255,.15)}
+.price-badge{position:absolute;top:-12px;right:20px;background:var(--accent);color:#fff;padding:4px 14px;border-radius:20px;font-size:.75rem;font-weight:700}
+.price-card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.price-amount{font-size:2.4rem;font-weight:800;margin:12px 0 4px}
+.price-amount span{font-size:1rem;color:var(--muted);font-weight:500}
+.price-desc{color:var(--muted);font-size:.9rem;margin-bottom:20px}
+.price-features{list-style:none;margin-bottom:28px}
+.price-features li{padding:8px 0;font-size:.9rem;color:var(--muted);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px}
+.price-features li::before{content:'✓';color:var(--accent);font-weight:700}
+
+/* TESTIMONIALS */
+.testimonials{background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.testimonial{background:var(--bg);border:1px solid var(--border);border-radius:var(--radius);padding:28px}
+.stars{color:#FFB800;margin-bottom:12px;font-size:1.1rem}
+.testimonial p{font-size:.95rem;color:var(--muted);font-style:italic;margin-bottom:16px}
+.testimonial-author{display:flex;align-items:center;gap:12px}
+.author-avatar{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.9rem}
+.author-info strong{font-size:.9rem;display:block}
+.author-info span{font-size:.8rem;color:var(--muted)}
+
+/* CONTACT */
+.contact-wrapper{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-info h3{font-size:1.4rem;font-weight:700;margin-bottom:16px}
+.contact-info p{color:var(--muted);margin-bottom:24px}
+.contact-detail{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--muted);font-size:.95rem}
+.contact-detail span:first-child{font-size:1.2rem}
+form{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px}
+.form-group{margin-bottom:20px}
+label{display:block;font-size:.85rem;font-weight:600;margin-bottom:8px;color:var(--muted)}
+input,textarea,select{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:8px;padding:12px 16px;color:var(--text);font-family:inherit;font-size:.95rem;transition:border-color .2s}
+input:focus,textarea:focus,select:focus{outline:none;border-color:var(--accent)}
+textarea{resize:vertical;min-height:100px}
+.form-btn{width:100%;background:var(--accent);color:#fff;border:none;padding:14px;border-radius:8px;font-weight:700;font-size:1rem;cursor:pointer;transition:all .25s}
+.form-btn:hover{box-shadow:0 4px 20px rgba(108,99,255,.4);transform:translateY(-1px)}
+
+/* FOOTER */
+footer{padding:40px 0;border-top:1px solid var(--border);text-align:center}
+footer p{color:var(--muted);font-size:.85rem}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .nav-links{display:none}
+  .mobile-toggle{display:block}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--surface);padding:20px;border-bottom:1px solid var(--border)}
+  .contact-wrapper{grid-template-columns:1fr}
+  .stats{gap:24px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Dev<span>Craft</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#contact" class="nav-cta">Get a Quote</a></li>
+    </ul>
+    <button class="mobile-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">☰</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <h1>I Build Things That<br><span class="gradient">Grow Your Business</span></h1>
+    <p>Content writing, workflow automation, and social media management — delivered fast, priced fairly, and built to get results.</p>
+    <div class="hero-buttons">
+      <a href="#contact" class="btn btn-primary">📩 Start a Project</a>
+      <a href="#services" class="btn btn-outline">View Services ↓</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="stat-num">150+</div><div class="stat-label">Projects Delivered</div></div>
+      <div class="stat"><div class="stat-num">98%</div><div class="stat-label">Client Satisfaction</div></div>
+      <div class="stat"><div class="stat-num">24hr</div><div class="stat-label">Avg. Response Time</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <span class="section-label">What I Do</span>
+    <h2 class="section-title">Services That Drive Results</h2>
+    <p class="section-sub">Every service is focused on one thing: making your business more visible, more efficient, and more profitable.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">✍️</div>
+        <h3>Content Writing</h3>
+        <p>SEO-optimized articles, website copy, emails, and product descriptions that convert readers into customers.</p>
+        <ul>
+          <li>Blog posts &amp; articles</li>
+          <li>Website &amp; landing page copy</li>
+          <li>Email sequences</li>
+          <li>Product descriptions</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">⚡</div>
+        <h3>Automation</h3>
+        <p>Save hours every week with custom workflows that handle repetitive tasks while you focus on growth.</p>
+        <ul>
+          <li>Zapier / Make workflows</li>
+          <li>Python scripts &amp; bots</li>
+          <li>Data scraping &amp; reporting</li>
+          <li>CRM &amp; email automation</li>
+        </ul>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <h3>Social Media</h3>
+        <p>Consistent, engaging content that builds your audience and turns followers into paying customers.</p>
+        <ul>
+          <li>Content calendars</li>
+          <li>Post design &amp; copywriting</li>
+          <li>Growth strategy</li>
+          <li>Analytics &amp; optimization</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" style="background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <span class="section-label">Pricing</span>
+    <h2 class="section-title">Simple, Transparent Pricing</h2>
+    <p class="section-sub">No hidden fees. No hourly surprises. Pick a package or request a custom quote.</p>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <div class="price-amount">$49 <span>/ project</span></div>
+        <p class="price-desc">Perfect for small, one-off tasks</p>
+        <ul class="price-features">
+          <li>1 blog post or page of copy</li>
+          <li>Basic SEO optimization</li>
+          <li>1 round of revisions</li>
+          <li>3-day delivery</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Get Started</a>
+      </div>
+      <div class="price-card featured">
+        <span class="price-badge">Most Popular</span>
+        <h3>Growth</h3>
+        <div class="price-amount">$149 <span>/ month</span></div>
+        <p class="price-desc">Ongoing content + light automation</p>
+        <ul class="price-features">
+          <li>4 blog posts per month</li>
+          <li>Social media content calendar</li>
+          <li>1 automation workflow</li>
+          <li>Priority support</li>
+          <li>Unlimited revisions</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary" style="width:100%;justify-content:center">Choose Growth</a>
+      </div>
+      <div class="price-card">
+        <h3>Scale</h3>
+        <div class="price-amount">$399 <span>/ month</span></div>
+        <p class="price-desc">Full content + automation engine</p>
+        <ul class="price-features">
+          <li>8 blog posts per month</li>
+          <li>Full social management</li>
+          <li>3 automation workflows</li>
+          <li>Weekly analytics reports</li>
+          <li>Dedicated Slack channel</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline" style="width:100%;justify-content:center">Choose Scale</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <span class="section-label">Testimonials</span>
+    <h2 class="section-title">What Clients Say</h2>
+    <p class="section-sub">Real feedback from real clients. Your review could be next.</p>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"Incredible work on our blog content. Organic traffic increased 240% in three months. Highly recommend."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JM</div>
+          <div class="author-info"><strong>Jordan M.</strong><span>Founder, TechStack.io</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"The automation workflows saved our team 15 hours a week. ROI paid for itself in the first week."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SK</div>
+          <div class="author-info"><strong>Sarah K.</strong><span>Operations Lead, Bloom Co</span></div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <div class="stars">★★★★★</div>
+        <p>"Our social following went from 2K to 18K in four months. The content strategy was spot on."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">RP</div>
+          <div class="author-info"><strong>Raj P.</strong><span>CEO, GrowthLab</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <span class="section-label">Get In Touch</span>
+    <h2 class="section-title">Let's Work Together</h2>
+    <p class="section-sub">Tell me about your project and I'll get back to you within 24 hours.</p>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <h3>Why Work With Me?</h3>
+        <p>I'm a solo freelancer who treats every project like it's my own business. You get direct communication, fast turnaround, and work that actually delivers results — not just fills a page.</p>
+        <div class="contact-detail"><span>📧</span> your-email@example.com</div>
+        <div class="contact-detail"><span>⚡</span> Usually respond within 2 hours</div>
+        <div class="contact-detail"><span>🌍</span> Available worldwide, async-friendly</div>
+        <div class="contact-detail"><span>💬</span> Also on Upwork, Fiverr, LinkedIn</div>
+      </div>
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" name="name" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" required placeholder="john@company.com">
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select name="service" required>
+            <option value="">Select a service...</option>
+            <option>Content Writing</option>
+            <option>Automation</option>
+            <option>Social Media Management</option>
+            <option>Custom Project</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Project Details</label>
+          <textarea name="message" required placeholder="Tell me about your project, timeline, and budget..."></textarea>
+        </div>
+        <button type="submit" class="form-btn">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 DevCraft. All rights reserved. Built with passion, deployed for free.</p>
+  </div>
+</footer>
+
+</body>
+</html>

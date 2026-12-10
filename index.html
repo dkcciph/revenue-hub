@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revenue Hub — Your Digital Business Dashboard</title>
+<meta name="description" content="Digital products, freelance services, and content — all in one place.">
+<meta property="og:title" content="Revenue Hub — Digital Products & Services">
+<meta property="og:description" content="Templates, tools, and freelance services to grow your business.">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #0a0a1a;
+  --surface: #12122a;
+  --card: #1a1a3e;
+  --border: #2a2a5a;
+  --text: #e0e0f0;
+  --muted: #8888aa;
+  --accent: #7c5cfc;
+  --accent2: #ff6b9d;
+  --accent3: #00d4aa;
+  --gradient: linear-gradient(135deg, #7c5cfc, #ff6b9d);
+}
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  position: relative;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(124,92,252,0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(124,92,252,0.15);
+  border: 1px solid rgba(124,92,252,0.3);
+  border-radius: 20px;
+  font-size: 0.85em;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.hero h1 {
+  font-size: clamp(2em, 5vw, 3.5em);
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+.hero h1 span { background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero p { font-size: 1.15em; color: var(--muted); max-width: 600px; margin: 0 auto 32px; }
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 48px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+.stat { text-align: center; }
+.stat-num { font-size: 2em; font-weight: 800; background: var(--gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.stat-label { font-size: 0.85em; color: var(--muted); margin-top: 4px; }
+
+/* Revenue Channels */
+.section { padding: 60px 0; }
+.section-title {
+  font-size: 1.8em;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+}
+.section-sub {
+  text-align: center;
+  color: var(--muted);
+  margin-bottom: 48px;
+  font-size: 1.05em;
+}
+
+.channels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.channel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px;
+  transition: all 0.3s;
+  text-decoration: none;
+  color: var(--text);
+  display: block;
+}
+.channel:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: 0 8px 32px rgba(124,92,252,0.2);
+}
+.channel-icon {
+  font-size: 2em;
+  margin-bottom: 16px;
+}
+.channel h3 {
+  font-size: 1.2em;
+  margin-bottom: 8px;
+}
+.channel p {
+  color: var(--muted);
+  font-size: 0.9em;
+  margin-bottom: 16px;
+}
+.channel-revenue {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(0,212,170,0.1);
+  border: 1px solid rgba(0,212,170,0.3);
+  border-radius: 8px;
+  color: var(--accent3);
+  font-size: 0.85em;
+  font-weight: 600;
+}
+
+/* Products */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+.product {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px;
+  transition: all 0.3s;
+}
+.product:hover {
+  border-color: var(--accent2);
+  box-shadow: 0 8px 32px rgba(255,107,157,0.15);
+}
+.product-tag {
+  display: inline-block;
+  padding: 3px 10px;
+  background: rgba(255,107,157,0.15);
+  border-radius: 6px;
+  font-size: 0.75em;
+  color: var(--accent2);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+.product h3 { font-size: 1.1em; margin-bottom: 8px; }
+.product p { color: var(--muted); font-size: 0.85em; margin-bottom: 16px; }
+.product-price {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.price { font-size: 1.5em; font-weight: 700; color: var(--accent); }
+.price-old { text-decoration: line-through; color: var(--muted); font-size: 0.85em; margin-left: 8px; }
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background: var(--gradient);
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.9em;
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover { transform: scale(1.05); box-shadow: 0 4px 20px rgba(124,92,252,0.4); }
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+}
+.btn-outline:hover { background: var(--accent); color: white; }
+
+/* CTA */
+.cta-section {
+  text-align: center;
+  padding: 80px 20px;
+  background: var(--surface);
+  border-radius: 24px;
+  margin: 40px 0;
+}
+.cta-section h2 { font-size: 2em; margin-bottom: 16px; }
+.cta-section p { color: var(--muted); margin-bottom: 32px; max-width: 500px; margin-left: auto; margin-right: auto; }
+.cta-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--muted);
+  font-size: 0.85em;
+  border-top: 1px solid var(--border);
+}
+footer a { color: var(--accent); text-decoration: none; }
+
+@media (max-width: 768px) {
+  .hero { padding: 60px 16px 40px; }
+  .hero-stats { gap: 24px; }
+  .channels, .products { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">🚀 Zero Investment Revenue System</div>
+    <h1>Build. Sell. <span>Earn.</span></h1>
+    <p>Digital products, freelance services, and content — multiple platforms, multiple channels, all working for you.</p>
+    <div class="cta-buttons" style="margin-bottom:0;">
+      <a href="05-landing-pages/digital-products/index.html" class="btn">Browse Products</a>
+      <a href="05-landing-pages/freelance-services/index.html" class="btn btn-outline">Hire Me</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">4</div>
+        <div class="stat-label">Digital Products</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">5</div>
+        <div class="stat-label">Service Channels</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">Platforms</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">$0</div>
+        <div class="stat-label">Investment</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Revenue Channels -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Revenue Channels</h2>
+    <p class="section-sub">Every channel runs independently — multiple income streams, zero cost to start.</p>
+    <div class="channels">
+      <a href="05-landing-pages/digital-products/index.html" class="channel">
+        <div class="channel-icon">📦</div>
+        <h3>Digital Products</h3>
+        <p>Prompt packs, templates, resume kits, and content toolkits on Gumroad & Etsy.</p>
+        <span class="channel-revenue">$200-800/mo potential</span>
+      </a>
+      <a href="05-landing-pages/freelance-services/index.html" class="channel">
+        <div class="channel-icon">💼</div>
+        <h3>Freelance Services</h3>
+        <p>Writing, automation, social media management on Fiverr, Upwork & LinkedIn.</p>
+        <span class="channel-revenue">$500-2000/mo potential</span>
+      </a>
+      <a class="channel" href="#">
+        <div class="channel-icon">✍️</div>
+        <h3>Content & Affiliate</h3>
+        <p>Blog posts, YouTube Shorts, X threads driving traffic to affiliate offers.</p>
+        <span class="channel-revenue">$100-500/mo potential</span>
+      </a>
+      <a href="05-landing-pages/lead-magnet/index.html" class="channel">
+        <div class="channel-icon">🎯</div>
+        <h3>Lead Generation</h3>
+        <p>Landing pages and email capture turning visitors into paying clients.</p>
+        <span class="channel-revenue">$300-1000/mo potential</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Digital Products</h2>
+    <p class="section-sub">Ready to sell. Priced to convert. Built to scale.</p>
+    <div class="products">
+      <div class="product">
+        <span class="product-tag">Best Seller</span>
+        <h3>AI Prompt Engineering Pack</h3>
+        <p>50 battle-tested prompts for ChatGPT & Claude. Business, marketing, coding, writing & productivity.</p>
+        <div class="product-price">
+          <div><span class="price">$12</span><span class="price-old">$24</span></div>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+      <div class="product">
+        <span class="product-tag">Popular</span>
+        <h3>Resume & Cover Letter Kit</h3>
+        <p>5 industry-specific resumes, 5 cover letters, ATS optimization guide. Land more interviews.</p>
+        <div class="product-price">
+          <div><span class="price">$9</span><span class="price-old">$19</span></div>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+      <div class="product">
+        <span class="product-tag">New</span>
+        <h3>30-Day Social Media Kit</h3>
+        <p>Post templates for X, LinkedIn, Instagram. Hook formulas, CTAs, hashtag research & calendar.</p>
+        <div class="product-price">
+          <div><span class="price">$15</span><span class="price-old">$29</span></div>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+      <div class="product">
+        <span class="product-tag">Bundle</span>
+        <h3>Notion Templates (5-Pack)</h3>
+        <p>Client Tracker, Content Calendar, Finance Dashboard, Job Pipeline, Weekly Review.</p>
+        <div class="product-price">
+          <div><span class="price">$29</span><span class="price-old">$49</span></div>
+          <a href="#" class="btn">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-section">
+      <h2>Ready to Work Together?</h2>
+      <p>Whether you need content, automation, or a complete digital strategy — I deliver fast and at the right price.</p>
+      <div class="cta-buttons">
+        <a href="05-landing-pages/freelance-services/index.html" class="btn">View Services & Pricing</a>
+        <a href="05-landing-pages/link-in-bio/index.html" class="btn btn-outline">All My Links</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Built with zero investment. Powered by ambition.</p>
+    <p style="margin-top:8px;">
+      <a href="05-landing-pages/link-in-bio/index.html">Links</a> ·
+      <a href="05-landing-pages/digital-products/index.html">Products</a> ·
+      <a href="05-landing-pages/freelance-services/index.html">Services</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

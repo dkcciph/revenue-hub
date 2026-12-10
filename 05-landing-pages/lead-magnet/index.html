@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Freelancer Starter Kit — 5 Templates + Guide</title>
+<meta name="description" content="Download the free Freelancer Starter Kit: 5 essential business templates and a step-by-step guide to your first $1,000 month.">
+<meta property="og:title" content="Free Freelancer Starter Kit — 5 Templates + Guide">
+<meta property="og:description" content="Everything you need to start freelancing. Free download, no strings attached.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://via.placeholder.com/1200x630/6C63FF/ffffff?text=Free+Starter+Kit">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0b0d17;--surface:#12152a;--border:#1e2240;
+  --text:#e4e6f0;--muted:#8b8fa8;--accent:#6C63FF;--accent2:#FF6584;
+  --radius:14px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px;position:relative;overflow-x:hidden}
+body::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 50% 0%,rgba(108,99,255,.12),transparent 60%),radial-gradient(ellipse at 50% 100%,rgba(255,101,132,.08),transparent 60%);pointer-events:none}
+
+.page{position:relative;z-index:1;width:100%;max-width:580px}
+
+/* Main card */
+.lead-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:48px 36px;text-align:center;position:relative;overflow:hidden}
+.lead-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(108,99,255,.1);border:1px solid rgba(108,99,255,.2);padding:6px 16px;border-radius:20px;font-size:.8rem;font-weight:600;color:var(--accent);margin-bottom:24px}
+.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:blink 1.5s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+
+h1{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:800;line-height:1.2;margin-bottom:16px}
+h1 .gradient{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{color:var(--muted);font-size:1.05rem;margin-bottom:36px;max-width:440px;margin-left:auto;margin-right:auto}
+
+/* What's inside */
+.whats-inside{text-align:left;margin-bottom:36px}
+.whats-inside h2{font-size:1rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin-bottom:16px;text-align:center}
+.checklist{list-style:none;display:grid;gap:12px}
+.checklist li{display:flex;align-items:flex-start;gap:12px;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:14px 16px;transition:border-color .2s}
+.checklist li:hover{border-color:var(--accent)}
+.check-icon{width:28px;height:28px;border-radius:8px;background:rgba(108,99,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.9rem}
+.check-text strong{display:block;font-size:.95rem;margin-bottom:2px}
+.check-text span{font-size:.82rem;color:var(--muted)}
+
+/* Form */
+.signup-form{margin-bottom:24px}
+.input-group{display:flex;gap:10px;margin-bottom:12px;flex-wrap:wrap}
+.input-group input{flex:1;min-width:200px;padding:14px 18px;background:var(--bg);border:1px solid var(--border);border-radius:10px;color:var(--text);font-size:1rem;font-family:inherit;transition:border-color .2s}
+.input-group input:focus{outline:none;border-color:var(--accent)}
+.submit-btn{width:100%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;padding:16px;border-radius:10px;font-weight:700;font-size:1.05rem;cursor:pointer;transition:all .25s;position:relative;overflow:hidden}
+.submit-btn:hover{transform:translateY(-1px);box-shadow:0 6px 28px rgba(108,99,255,.4)}
+.submit-btn::after{content:'';position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.15),transparent);transition:left .5s}
+.submit-btn:hover::after{left:100%}
+
+.form-note{font-size:.8rem;color:var(--muted);display:flex;align-items:center;justify-content:center;gap:6px}
+
+/* Urgency */
+.urgency{background:rgba(255,101,132,.08);border:1px solid rgba(255,101,132,.15);border-radius:10px;padding:14px;margin-top:24px;display:flex;align-items:center;gap:12px;justify-content:center}
+.urgency-icon{font-size:1.4rem}
+.urgency-text{font-size:.85rem}
+.urgency-text strong{color:var(--accent2)}
+
+/* Social proof */
+.proof-row{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:24px}
+.mini-avatars{display:flex}
+.mini-avatar{width:28px;height:28px;border-radius:50%;border:2px solid var(--surface);margin-left:-8px;display:flex;align-items:center;justify-content:center;font-size:.65rem;color:#fff;font-weight:700}
+.mini-avatar:first-child{margin-left:0}
+.mini-avatar:nth-child(1){background:#6C63FF}
+.mini-avatar:nth-child(2){background:#FF6584}
+.mini-avatar:nth-child(3){background:#00D2B4}
+.mini-avatar:nth-child(4){background:#FFB800}
+.proof-text{font-size:.82rem;color:var(--muted)}
+.proof-text strong{color:var(--text)}
+
+/* Thank you (hidden by default) */
+.thank-you{display:none;text-align:center;padding:40px 0}
+.thank-you .check-big{width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:2rem}
+.thank-you h2{font-size:1.6rem;font-weight:800;margin-bottom:12px}
+.thank-you p{color:var(--muted);font-size:1rem}
+</style>
+</head>
+<body>
+
+<div class="page">
+  <div class="lead-card">
+    <div id="mainContent">
+      <div class="badge"><span class="dot"></span> FREE Download — Limited Time</div>
+      <h1>The Freelancer<br><span class="gradient">Starter Kit</span></h1>
+      <p class="subtitle">Everything you need to land your first client and earn your first $1,000. Five premium templates + a complete playbook. Yours free.</p>
+
+      <div class="whats-inside">
+        <h2>What's Inside</h2>
+        <ul class="checklist">
+          <li>
+            <div class="check-icon">📄</div>
+            <div class="check-text"><strong>Proposal Template</strong><span>Win clients with professional proposals that close</span></div>
+          </li>
+          <li>
+            <div class="check-icon">📋</div>
+            <div class="check-text"><strong>Contract Template</strong><span>Protect yourself with a simple freelancer agreement</span></div>
+          </li>
+          <li>
+            <div class="check-icon">💰</div>
+            <div class="check-text"><strong>Invoice Template</strong><span>Get paid on time with a clean, professional invoice</span></div>
+          </li>
+          <li>
+            <div class="check-icon">📧</div>
+            <div class="check-text"><strong>Cold Outreach Scripts</strong><span>10 proven email/DM templates with 40%+ reply rates</span></div>
+          </li>
+          <li>
+            <div class="check-icon">🗺️</div>
+            <div class="check-text"><strong>$1K Month Roadmap</strong><span>Week-by-week plan to your first $1,000 in freelance income</span></div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="signup-form" id="signupForm">
+        <div class="input-group">
+          <input type="text" name="name" placeholder="Your first name" required>
+          <input type="email" name="email" placeholder="Your best email" required>
+        </div>
+        <button type="submit" class="submit-btn">🎁 Get the Free Kit Instantly →</button>
+        <p class="form-note" style="margin-top:12px">🔒 No spam. Unsubscribe anytime.</p>
+      </form>
+
+      <div class="urgency">
+        <div class="urgency-icon">⏰</div>
+        <div class="urgency-text">This free version includes <strong>bonus outreach scripts</strong> — only available until we hit 5,000 downloads.</div>
+      </div>
+
+      <div class="proof-row">
+        <div class="mini-avatars">
+          <div class="mini-avatar">JM</div>
+          <div class="mini-avatar">SK</div>
+          <div class="mini-avatar">RP</div>
+          <div class="mini-avatar">AL</div>
+        </div>
+        <div class="proof-text"><strong>4,200+</strong> creators already downloaded</div>
+      </div>
+    </div>
+
+    <div class="thank-you" id="thankYou">
+      <div class="check-big">✓</div>
+      <h2>You're In! 🎉</h2>
+      <p>Check your inbox — your Freelancer Starter Kit is on its way.<br>While you wait, follow me on social for daily tips.</p>
+      <div style="display:flex;gap:12px;justify-content:center;margin-top:24px">
+        <a href="https://twitter.com" style="color:var(--accent);font-weight:600;font-size:.9rem">Twitter →</a>
+        <a href="https://linkedin.com" style="color:var(--accent);font-weight:600;font-size:.9rem">LinkedIn →</a>
+        <a href="https://youtube.com" style="color:var(--accent);font-weight:600;font-size:.9rem">YouTube →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.getElementById('signupForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  // Replace with your actual form endpoint (Formspree, ConvertKit, Mailchimp, etc.)
+  // For now, show the thank-you state
+  document.getElementById('mainContent').style.display = 'none';
+  document.getElementById('thankYou').style.display = 'block';
+  // In production, submit the form data first:
+  // fetch('https://your-endpoint.com', { method: 'POST', body: new FormData(this) })
+  //   .then(() => { /* show thank you */ });
+});
+</script>
+
+</body>
+</html>

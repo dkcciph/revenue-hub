@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>@YourName — Links, Products &amp; Socials</title>
+<meta name="description" content="All my links in one place. Find my services, products, content, and socials.">
+<meta property="og:title" content="@YourName — All Links">
+<meta property="og:description" content="Services, products, and socials — all in one place.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f0f1a;--surface:#1a1a2e;--border:#2a2a40;
+  --text:#e8e8f0;--muted:#8888a8;--accent:#6C63FF;--accent2:#FF6584;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:40px 20px 60px;position:relative;overflow-x:hidden}
+
+/* animated bg */
+body::before{content:'';position:fixed;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(ellipse at 30% 20%,rgba(108,99,255,.08),transparent 50%),radial-gradient(ellipse at 70% 80%,rgba(255,101,132,.06),transparent 50%);animation:drift 20s ease-in-out infinite alternate;pointer-events:none;z-index:0}
+@keyframes drift{0%{transform:translate(0,0)}100%{transform:translate(-3%,3%)}}
+
+.card{position:relative;z-index:1;width:100%;max-width:420px}
+
+/* Profile */
+.profile{text-align:center;margin-bottom:32px}
+.avatar{width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:2.4rem;color:#fff;font-weight:800;box-shadow:0 0 32px rgba(108,99,255,.3);position:relative}
+.avatar::after{content:'';position:absolute;inset:-4px;border-radius:50%;border:2px solid rgba(108,99,255,.3);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.05)}}
+.profile h1{font-size:1.4rem;font-weight:800;margin-bottom:4px}
+.profile .handle{color:var(--accent);font-size:.9rem;font-weight:600;margin-bottom:8px}
+.profile p{color:var(--muted);font-size:.9rem;max-width:320px;margin:0 auto}
+
+/* Social icons */
+.socials{display:flex;gap:12px;justify-content:center;margin-bottom:32px}
+.social-icon{width:40px;height:40px;border-radius:50%;background:var(--surface);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:all .25s;cursor:pointer;text-decoration:none;color:var(--muted)}
+.social-icon:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px);box-shadow:0 4px 16px rgba(108,99,255,.2)}
+
+/* Links */
+.links{display:flex;flex-direction:column;gap:12px;margin-bottom:32px}
+.link-item{display:flex;align-items:center;gap:14px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:16px 20px;text-decoration:none;color:var(--text);transition:all .25s;position:relative;overflow:hidden}
+.link-item::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(108,99,255,.05),transparent);opacity:0;transition:opacity .25s}
+.link-item:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 4px 20px rgba(108,99,255,.12)}
+.link-item:hover::before{opacity:1}
+.link-icon{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;position:relative;z-index:1}
+.link-item:nth-child(1) .link-icon{background:rgba(108,99,255,.15)}
+.link-item:nth-child(2) .link-icon{background:rgba(255,101,132,.15)}
+.link-item:nth-child(3) .link-icon{background:rgba(0,210,180,.15)}
+.link-item:nth-child(4) .link-icon{background:rgba(255,184,0,.15)}
+.link-item:nth-child(5) .link-icon{background:rgba(132,94,194,.15)}
+.link-item:nth-child(6) .link-icon{background:rgba(255,77,109,.15)}
+.link-item:nth-child(7) .link-icon{background:rgba(0,180,220,.15)}
+.link-text{position:relative;z-index:1}
+.link-text strong{display:block;font-size:.95rem;font-weight:600}
+.link-text span{font-size:.8rem;color:var(--muted)}
+.link-arrow{margin-left:auto;color:var(--muted);font-size:.8rem;position:relative;z-index:1;transition:transform .25s}
+.link-item:hover .link-arrow{transform:translateX(4px);color:var(--accent)}
+
+/* Featured */
+.featured{background:linear-gradient(135deg,var(--accent),var(--accent2));border:none;color:#fff}
+.featured .link-icon{background:rgba(255,255,255,.2)}
+.featured .link-text span{color:rgba(255,255,255,.8)}
+.featured .link-arrow{color:rgba(255,255,255,.8)}
+.featured:hover{box-shadow:0 4px 24px rgba(108,99,255,.35)}
+.featured::before{display:none}
+
+/* Footer */
+.footer{text-align:center;margin-top:auto;padding-top:24px}
+.footer p{color:var(--muted);font-size:.75rem}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="profile">
+    <div class="avatar">YN</div>
+    <h1>Your Name</h1>
+    <div class="handle">@yourhandle</div>
+    <p>Creator • Freelancer • Builder. I make tools and content that help people work smarter.</p>
+  </div>
+
+  <div class="socials">
+    <a href="https://twitter.com" class="social-icon" title="X / Twitter">𝕏</a>
+    <a href="https://linkedin.com" class="social-icon" title="LinkedIn">in</a>
+    <a href="https://youtube.com" class="social-icon" title="YouTube">▶</a>
+    <a href="https://instagram.com" class="social-icon" title="Instagram">📷</a>
+    <a href="https://github.com" class="social-icon" title="GitHub">⌨</a>
+  </div>
+
+  <div class="links">
+    <a href="../digital-products/index.html" class="link-item featured">
+      <div class="link-icon">🔥</div>
+      <div class="link-text">
+        <strong>NEW: AI Prompt Toolkit</strong>
+        <span>500+ prompts — 50% off launch sale</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="../freelance-services/index.html" class="link-item">
+      <div class="link-icon">💼</div>
+      <div class="link-text">
+        <strong>Hire Me — Freelance Services</strong>
+        <span>Writing, automation, social media</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="../digital-products/index.html" class="link-item">
+      <div class="link-icon">📦</div>
+      <div class="link-text">
+        <strong>Digital Product Shop</strong>
+        <span>Templates, guides &amp; tools</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="https://youtube.com" class="link-item">
+      <div class="link-icon">🎬</div>
+      <div class="link-text">
+        <strong>YouTube Channel</strong>
+        <span>Tutorials, tips &amp; behind-the-scenes</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="https://medium.com" class="link-item">
+      <div class="link-icon">✍️</div>
+      <div class="link-text">
+        <strong>Read My Blog</strong>
+        <span>Weekly articles on productivity &amp; growth</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="https://discord.gg" class="link-item">
+      <div class="link-icon">💬</div>
+      <div class="link-text">
+        <strong>Join the Community</strong>
+        <span>2,000+ creators helping each other</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+
+    <a href="../lead-magnet/index.html" class="link-item">
+      <div class="link-icon">🎁</div>
+      <div class="link-text">
+        <strong>Free: Freelancer Starter Kit</strong>
+        <span>5 templates + step-by-step guide</span>
+      </div>
+      <div class="link-arrow">→</div>
+    </a>
+  </div>
+
+  <div class="footer">
+    <p>Built with ❤️ • Hosted free on GitHub Pages</p>
+  </div>
+</div>
+
+</body>
+</html>
