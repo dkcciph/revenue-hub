@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Money Guide — Learn AI with DineshRajput</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;background:#0a0a1a;color:#e0e0f0;min-height:100vh;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;background:linear-gradient(135deg,#0a0a1a 0%,#1a1040 50%,#0a0a1a 100%);position:relative}
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(circle at 50% 30%,rgba(124,92,252,0.15),transparent 60%)}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;background:rgba(0,232,143,0.1);border:1px solid rgba(0,232,143,0.3);border-radius:30px;font-size:0.85em;color:#00e88f;margin-bottom:24px}
+.badge .dot{width:8px;height:8px;background:#00e88f;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.3}}
+h1{font-size:clamp(2em,5vw,3.5em);font-weight:800;line-height:1.15;margin-bottom:16px;max-width:700px}
+h1 span{background:linear-gradient(135deg,#7c5cfc,#ff6b9d);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.subtitle{font-size:1.15em;color:#9999cc;max-width:550px;margin-bottom:40px;line-height:1.6}
+.lead-form{background:rgba(22,22,56,0.9);border:1px solid #252560;border-radius:16px;padding:32px;max-width:460px;width:100%;backdrop-filter:blur(10px)}
+.lead-form h3{font-size:1.2em;margin-bottom:8px}
+.lead-form p{font-size:0.85em;color:#7777aa;margin-bottom:20px}
+.form-group{margin-bottom:14px}
+.form-group input{width:100%;padding:14px 16px;background:#111128;border:1px solid #252560;border-radius:10px;color:#e0e0f0;font-size:1em;font-family:inherit;outline:none;transition:border 0.3s}
+.form-group input:focus{border-color:#7c5cfc}
+.form-group input::placeholder{color:#555577}
+.submit-btn{width:100%;padding:16px;background:linear-gradient(135deg,#7c5cfc,#5c8cff);border:none;border-radius:10px;color:#fff;font-size:1.05em;font-weight:700;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;font-family:inherit}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 8px 30px rgba(124,92,252,0.4)}
+.trust{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px;font-size:0.8em;color:#7777aa}
+.trust span{display:flex;align-items:center;gap:4px}
+.benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;max-width:900px;margin:40px auto 0;padding:0 24px}
+.benefit{background:rgba(22,22,56,0.6);border:1px solid #252560;border-radius:12px;padding:20px;text-align:left}
+.benefit-icon{font-size:1.8em;margin-bottom:10px}
+.benefit h4{font-size:1em;margin-bottom:6px}
+.benefit p{font-size:0.85em;color:#7777aa;line-height:1.5}
+.social-proof{margin-top:48px;padding:20px;text-align:center}
+.social-proof p{color:#7777aa;font-size:0.9em}
+.social-proof .count{color:#00e88f;font-weight:700;font-size:1.1em}
+.success-msg{display:none;text-align:center;padding:40px 20px}
+.success-msg h3{color:#00e88f;font-size:1.4em;margin-bottom:12px}
+.success-msg p{color:#9999cc;line-height:1.6}
+.yt-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:12px 24px;background:rgba(255,0,0,0.1);border:1px solid rgba(255,0,0,0.3);border-radius:10px;color:#ff4444;text-decoration:none;font-weight:600;transition:background 0.3s}
+.yt-link:hover{background:rgba(255,0,0,0.2)}
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="badge"><span class="dot"></span> FREE GUIDE — 500+ Downloads</div>
+  <h1>The <span>7 Money Rules</span> Nobody Teaches You</h1>
+  <p class="subtitle">Get the exact strategies from our viral YouTube Shorts — in one free PDF guide. Join 500+ people who are already using these rules to build wealth.</p>
+  <div class="lead-form" id="formContainer">
+    <h3>Get Your Free Guide Instantly</h3>
+    <p>No spam. Unsubscribe anytime. We respect your inbox.</p>
+    <form id="leadForm" action="https://formsubmit.co/dkc.career1@gmail.com" method="POST">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="New Lead: 7 Money Rules Guide">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="">
+      <input type="hidden" name="source" value="youtube-shorts-landing">
+      <div class="form-group">
+        <input type="text" name="name" placeholder="Your first name" required>
+      </div>
+      <div class="form-group">
+        <input type="email" name="email" placeholder="Your best email" required>
+      </div>
+      <button type="submit" class="submit-btn">Send Me The Free Guide</button>
+    </form>
+    <div class="trust">
+      <span>🔒 No spam</span>
+      <span>📧 Instant delivery</span>
+      <span>🎁 100% free</span>
+    </div>
+  </div>
+  <div class="success-msg" id="successMsg">
+    <h3>You're In! Check Your Email</h3>
+    <p>We just sent the "7 Money Rules" guide to your inbox.<br>While you wait, check out our latest Shorts:</p>
+    <a href="https://www.youtube.com/@LearnAIwithDIneshRajput/shorts" target="_blank" class="yt-link">Watch Our Shorts on YouTube</a>
+  </div>
+  <div class="benefits">
+    <div class="benefit">
+      <div class="benefit-icon">💰</div>
+      <h4>The 50/30/20 Rule Explained</h4>
+      <p>How to split your income so you never go broke — the same rule millionaires follow.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🏦</div>
+      <h4>Why Your Bank Robs You</h4>
+      <p>Your savings lose money every year. Learn where smart people actually put their cash.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🤖</div>
+      <h4>5 Free AI Tools for Income</h4>
+      <p>AI websites that can save you hours and help you earn more — completely free.</p>
+    </div>
+  </div>
+  <div class="social-proof">
+    <p>Join <span class="count">500+</span> subscribers learning to build wealth with AI</p>
+  </div>
+</div>
+<script>
+const form = document.getElementById('leadForm');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = form.querySelector('.submit-btn');
+  btn.textContent = 'Sending...';
+  btn.disabled = true;
+  const data = new FormData(form);
+  const lead = {name: data.get('name'), email: data.get('email'), source: 'youtube-shorts-landing', timestamp: new Date().toISOString()};
+  const leads = JSON.parse(localStorage.getItem('captured_leads') || '[]');
+  leads.push(lead);
+  localStorage.setItem('captured_leads', JSON.stringify(leads));
+  try { await fetch(form.action, {method: 'POST', body: data, headers: {'Accept': 'application/json'}}); } catch(err) {}
+  document.getElementById('formContainer').style.display = 'none';
+  document.getElementById('successMsg').style.display = 'block';
+});
+</script>
+</body>
+</html>
